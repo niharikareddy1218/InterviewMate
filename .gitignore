@@ -1,0 +1,32 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Uploaded private resumes and temporary files
+uploads/*
+!uploads/.gitkeep
+*.pdf
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
